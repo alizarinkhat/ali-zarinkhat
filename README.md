@@ -18,6 +18,7 @@ I'm particularly interested in applying mathematical thinking to data science, m
 ### Areas of Interest
 
 - Machine Learning and Deep Learning
+- Reinforcement Learning
 - Geometric Deep Learning
 - Spectral Geometry
 - Mathematical Foundations of AI
